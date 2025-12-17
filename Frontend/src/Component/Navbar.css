@@ -1,0 +1,88 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Helvetica, Arial, sans-serif;
+}
+
+/* Navbar container */
+.navbar {
+  height: 80px;
+  width: 100%;
+  background-color: #ff5200; /* Swiggy orange */
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 60px;
+}
+
+/* Left section */
+.navbar-left {
+  display: flex;
+  align-items: center;
+}
+
+.logo {
+  height: 45px;
+  cursor: pointer;
+}
+
+/* Center section */
+.navbar-center {
+  display: flex;
+  gap: 40px;
+}
+
+.navbar-center a {
+  color: white;
+  text-decoration: none;
+  font-size: 17px;
+  font-weight: 500;
+  transition: opacity 0.2s ease;
+}
+
+.navbar-center a:hover {
+  opacity: 0.8;
+}
+
+/* Right section */
+.navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+/* Get App button */
+.app-btn {
+  color: white;
+  text-decoration: none;
+  padding: 10px 22px;
+  border: 1.5px solid white;
+  border-radius: 30px;
+  font-size: 16px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.app-btn:hover {
+  background-color: white;
+  color: #ff5200;
+}
+
+/* Sign in button */
+.signin-btn {
+  background-color: black;
+  color: white;
+  text-decoration: none;
+  padding: 12px 28px;
+  border-radius: 30px;
+  font-size: 16px;
+  font-weight: 600;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.signin-btn:hover {
+  background-color: #1a1a1a;
+  transform: scale(1.05);
+}

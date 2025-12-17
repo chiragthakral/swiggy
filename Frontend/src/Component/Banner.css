@@ -1,0 +1,187 @@
+/* Banner main section */
+.banner {
+  position: relative;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #ff5200, #ff7a18);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  padding: 40px 20px;
+  color: #fff;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* Decorative images */
+.banner-img {
+  position: absolute;
+  width: 320px;
+  opacity: 0.95;
+}
+
+.left-img {
+  left: -40px;
+  bottom: 0;
+}
+
+.right-img {
+  right: -40px;
+  top: 80px;
+}
+
+/* Banner content */
+.banner-content {
+  max-width: 1100px;
+  width: 100%;
+  z-index: 2;
+  text-align: left;
+}
+
+/* Heading */
+.banner-content h1 {
+  font-size: 44px;
+  font-weight: 700;
+  line-height: 1.2;
+  margin-bottom: 30px;
+}
+
+/* Search section */
+.search-wrapper {
+  display: flex;
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  margin-bottom: 40px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+.location-input,
+.search-input {
+  display: flex;
+  align-items: center;
+  padding: 14px 16px;
+  gap: 10px;
+  color: #555;
+}
+
+.location-input {
+  width: 35%;
+  border-right: 1px solid #eee;
+}
+
+.search-input {
+  width: 65%;
+}
+
+.search-wrapper input {
+  border: none;
+  outline: none;
+  width: 100%;
+  font-size: 15px;
+}
+
+/* Service cards */
+.service-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+/* Individual card */
+.card {
+  background: #fff;
+  color: #333;
+  border-radius: 18px;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+}
+
+/* Card text */
+.card h3 {
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.card p {
+  font-size: 13px;
+  color: #777;
+  margin-bottom: 8px;
+}
+
+/* Badge */
+.badge {
+  display: inline-block;
+  background: #ff5200;
+  color: #fff;
+  font-size: 12px;
+  padding: 4px 8px;
+  border-radius: 6px;
+  font-weight: 600;
+}
+
+/* Card image */
+.card img {
+  width: 70px;
+  height: auto;
+}
+
+/* Arrow icon */
+.arrow {
+  position: absolute;
+  bottom: 16px;
+  right: 16px;
+  font-size: 20px;
+  color: #ff5200;
+}
+
+/* Responsive Design */
+@media (max-width: 992px) {
+  .service-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .banner-content h1 {
+    font-size: 36px;
+  }
+}
+
+@media (max-width: 768px) {
+  .search-wrapper {
+    flex-direction: column;
+  }
+
+  .location-input,
+  .search-input {
+    width: 100%;
+    border-right: none;
+    border-bottom: 1px solid #eee;
+  }
+
+  .service-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .banner-img {
+    display: none;
+  }
+
+  .banner-content h1 {
+    font-size: 30px;
+    text-align: center;
+  }
+
+  .banner-content {
+    text-align: center;
+  }
+}
